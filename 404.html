@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Drolla Client</title>
+<script>
+(function () {
+  var p = location.pathname;
+  if (p.toLowerCase().indexOf("/adrolla-client") === 0) {
+    location.replace("/Drolla" + p.substring("/adrolla-client".length) + location.search + location.hash);
+  }
+})();
+</script>
+</head>
+<body>
+<p>Seite nicht gefunden. <a href="/Drolla/">Zum Drolla Client</a></p>
+</body>
+</html>
